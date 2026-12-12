@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BugTrack Lite</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>BugTrack Lite</h1>
+    <p>Bug Tracking and Management System</p>
+
+
+    <!-- DASHBOARD -->
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h3>Total Bugs</h3>
+            <h2 id="totalBugs">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Open Bugs</h3>
+            <h2 id="openBugs">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>In Progress Bugs</h3>
+            <h2 id="inProgressBugs">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Resolved Bugs</h3>
+            <h2 id="resolvedBugs">0</h2>
+        </div>
+
+    </div>
+
+
+    <!-- ADD NEW BUG -->
+
+    <h2>Add New Bug</h2>
+
+    <form id="bugForm">
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Enter bug title"
+            required
+        >
+
+        <select id="severity">
+
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+
+        </select>
+
+        <select id="status">
+
+            <option value="Open">Open</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Resolved">Resolved</option>
+
+        </select>
+
+        <button type="submit">Add Bug</button>
+
+    </form>
+
+
+    <!-- BUG REPORTS -->
+
+    <h2>Bug Reports</h2>
+
+
+    <!-- SEARCH BUGS -->
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by bug title or severity..."
+    >
+
+
+    <!-- FILTER BUGS BY STATUS -->
+
+    <select id="statusFilter">
+
+        <option value="All">All Statuses</option>
+        <option value="Open">Open</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Resolved">Resolved</option>
+
+    </select>
+
+
+    <!-- DISPLAY BUGS -->
+
+    <div id="bugList"></div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

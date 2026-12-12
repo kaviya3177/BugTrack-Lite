@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1797059829796,
+    "title": "Signup page not loading",
+    "severity": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 1797061558756,
+    "title": "Login issue",
+    "severity": "High",
+    "status": "Resolved"
+  },
+  {
+    "id": 1797062548919,
+    "title": "Profit Issue",
+    "severity": "Low",
+    "status": "In Progress"
+  }
+]
